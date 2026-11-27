@@ -9,54 +9,46 @@
 </head>
 <body>
 
-  <header>
-    <h1>LATIF ORTHOPEDIC HOSPITAL</h1>
-    <p>Staff Duty Roster & Leave Management</p>
-  </header>
+<header>
+  <h1>LATIF ORTHOPEDIC HOSPITAL</h1>
+  <p>Staff Duty Roster & Leave Management</p>
+</header>
 
-  <main class="container">
-    <h2>Staff Management Portal</h2>
-    <p>Welcome to Latif Hospital</p>
+<main class="container">
+  <h2>Staff Duty Management</h2>
+  <p>Manage Morning and Evening Shifts</p>
 
-    <div class="dashboard">
-      <div class="card">
-        <h3>Duty Roster</h3>
-        <p>Manage Morning & Evening Shifts</p>
-        <button onclick="showMessage('Duty Roster')">
-          Open Duty Roster
-        </button>
-      </div>
+  <section class="card">
+    <h3>Assign Staff Duty</h3>
 
-      <div class="card">
-        <h3>Leave Management</h3>
-        <p>Apply and manage staff leaves</p>
-        <button onclick="showMessage('Leave Management')">
-          Open Leave Management
-        </button>
-      </div>
+    <label>Select Date</label>
+    <input type="date" id="dutyDate">
 
-      <div class="card">
-        <h3>Staff List</h3>
-        <p>Manage hospital employees</p>
-        <button onclick="showMessage('Staff List')">
-          View Staff
-        </button>
-      </div>
+    <label>Select Staff</label>
+    <select id="staffSelect">
+      <option value="">Loading Staff...</option>
+    </select>
 
-      <div class="card">
-        <h3>Monthly Reports</h3>
-        <p>View monthly staff reports</p>
-        <button onclick="showMessage('Monthly Reports')">
-          View Reports
-        </button>
-      </div>
-    </div>
-  </main>
+    <label>Select Shift</label>
+    <select id="shiftSelect">
+      <option value="Morning">Morning Shift</option>
+      <option value="Evening">Evening Shift</option>
+    </select>
 
-  <footer>
-    LATIF HOSPITAL | Staff Management System
-  </footer>
+    <button onclick="assignDuty()">Assign Duty</button>
+    <p id="message"></p>
+  </section>
 
- <script type="module" src="app.js"></script>
+  <section class="card">
+    <h3>Daily Duty Roster</h3>
+    <div id="rosterList">Select a date to view duties.</div>
+  </section>
+</main>
+
+<footer>
+  LATIF HOSPITAL | Staff Management System
+</footer>
+
+<script type="module" src="app.js"></script>
 </body>
 </html>
