@@ -95,7 +95,7 @@ onAuthStateChanged(auth, async (user) => {
     main.style.display = "block";
 
     await loadStaff();
-    await loadRoster();
+    await window.loadRoster();
 
   } catch (error) {
     alert("Account verification failed: " + error.message);
