@@ -148,7 +148,9 @@ function localToday() {
 
 dateInput.value = localToday();
 
-dateInput.addEventListener("change", loadRoster);
+dateInput.addEventListener("change", () => {
+  window.loadRoster();
+});
 
 // Assign and save duty
 window.assignDuty = async function () {
