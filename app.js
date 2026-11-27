@@ -186,7 +186,7 @@ window.assignDuty = async function () {
     });
 
     message.textContent = "Duty saved successfully!";
-    await loadRoster();
+    await window.loadRoster();
 
   } catch (error) {
     message.textContent = "Error saving duty: " + error.message;
